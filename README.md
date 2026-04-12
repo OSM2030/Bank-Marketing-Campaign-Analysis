@@ -46,8 +46,7 @@ If I were advising this bank:
 - `dashboard_screenshot.png` — snapshot of the Tableau dashboard
 
 ## Tableau Dashboard
-> Currently working on publishing the interactive dashboard to Tableau Public.
-> Link will be updated here once live: [Coming Soon]
+Dashboard
 
 ## Dataset Source
 UCI Bank Marketing Dataset — available on Kaggle
