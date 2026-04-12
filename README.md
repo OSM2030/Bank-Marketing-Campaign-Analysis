@@ -46,7 +46,8 @@ If I were advising this bank:
 - `dashboard_screenshot.png` — snapshot of the Tableau dashboard
 
 ## Tableau Dashboard
-Dashboard
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/80fee2df-df41-4bb1-bf0d-e16bd5872178" />
+
 
 ## Dataset Source
 UCI Bank Marketing Dataset — available on Kaggle
